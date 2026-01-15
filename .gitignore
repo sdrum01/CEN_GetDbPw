@@ -1,0 +1,28 @@
+# Datenformate
+
+# Compilierte Einheiten
+*.dcu
+*.ppu
+*.o
+*.compiled
+
+# Temporäre Dateien / Backups
+*.~pas
+*.~dfm
+*.bak
+*.tmp
+*.cfg
+
+*.log
+
+
+# Lazarus generiert auch manchmal:
+backup/
+test/
+zeoslib/zeosdbo/
+db_zum_rücksetzen/
+*.or
+
+# IDE-spezifisch (optional)
+*.lps    # Lazarus Session-Dateien
+# *.lpi    # Projekt-Informationen (nur ignorieren, wenn nicht geteilt)

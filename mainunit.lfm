@@ -1,0 +1,60 @@
+object MainForm: TMainForm
+  Left = 362
+  Height = 151
+  Top = 127
+  Width = 321
+  BorderStyle = bsSingle
+  Caption = 'CEN_GetDbPw'
+  ClientHeight = 151
+  ClientWidth = 321
+  Position = poDesktopCenter
+  LCLVersion = '2.0.12.0'
+  object e_dbconfig: TEdit
+    Left = 8
+    Height = 23
+    Top = 24
+    Width = 304
+    OnChange = e_dbconfigChange
+    TabOrder = 0
+  end
+  object Label1: TLabel
+    Left = 8
+    Height = 15
+    Top = 8
+    Width = 58
+    Caption = 'DBCONFIG'
+    ParentColor = False
+  end
+  object l_user0: TLabel
+    Left = 8
+    Height = 15
+    Top = 56
+    Width = 28
+    Caption = 'user0'
+    ParentColor = False
+  end
+  object e_user0pw: TEdit
+    Left = 8
+    Height = 23
+    Top = 73
+    Width = 304
+    ReadOnly = True
+    TabOrder = 1
+  end
+  object e_user1pw: TEdit
+    Left = 8
+    Height = 23
+    Top = 113
+    Width = 304
+    ReadOnly = True
+    TabOrder = 2
+  end
+  object l_user1: TLabel
+    Left = 8
+    Height = 15
+    Top = 97
+    Width = 28
+    Caption = 'user1'
+    ParentColor = False
+  end
+end
